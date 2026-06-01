@@ -1,0 +1,18 @@
+{
+    "welcome_message": "Hello everyone! I'm {bot.user.name}, a dice rolling bot for RPGs!\nHere are some of the main commands you can use:\n- `/roll [number]d[sides] [+ [bonus]]`: Roll dice with the specified number of sides and add an optional bonus.\n`/info`: View information on how to use the bot and all available commands.\n`/history`: View the history of your last rolls.\n`/access`: Enable or disable accessibility (TTS) for dice rolls.\nIf you want to learn more, visit my official website! [Insert website link here]",
+    "access_disabled": "Accessibility disabled.",
+    "access_enabled": "Accessibility enabled. All rolls will now have TTS.",
+    "result": "Total result:",
+    "bonus": "Bonus",
+    "total_result": "Total Result:",
+    "disadvantage_result": "Disadvantage Result:",
+    "advantage_result": "Advantage Result:",
+    "info_message": "Here are the commands you can use:\n- `/roll`: Roll dice with the specified number of sides.\n- `/adv`: Roll dice with advantage.\n- `/dis`: Roll dice with disadvantage.\n- `/secret`: Roll dice secretly.\n- `/explode`: Roll dice with explosion at maximum value.\n- `/history`: View your roll history.",
+    "details": "Details:",
+    "explode_total": "**Total explosive roll result:**",
+    "roll_error": "There was an error processing your command. Please make sure you use the correct format.",
+    "invalid_sides": "The number of sides on the die must be greater than 0. Please use a die with at least 1 side.",
+    "secret_roll": "Secret roll:",
+    "secret_roll_notification": "The result has been sent to your DMs!",
+    "non_history": "No rolls recorded"
+}

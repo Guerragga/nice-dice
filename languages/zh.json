@@ -1,0 +1,18 @@
+{
+    "welcome_message": "大家好！我是{bot.user.name}，一个为RPG游戏投掷骰子的机器人！\n以下是您可以使用的一些主要命令：\n- `/roll [数量]d [面数] [+ [奖励]]`：投掷具有指定面数的骰子，并可选择添加奖励。\n`/info`：查看有关如何使用机器人和所有可用命令的信息。\n`/history`：查看您最近的投掷历史。\n`/access`：启用或禁用骰子投掷的无障碍（TTS）。\n想了解更多信息，请访问我的官方网站！",
+    "access_disabled": "无障碍功能已禁用。",
+    "access_enabled": "无障碍功能已启用。所有投掷现在将使用TTS。",
+    "result": "总结果：",
+    "bonus": "奖励",
+    "total_result": "总结果：",
+    "disadvantage_result": "劣势结果：",
+    "advantage_result": "优势结果：",
+    "info_message": "以下是您可以使用的命令：\n- `/roll`：投掷具有指定面数的骰子。\n- `/adv`：投掷带有优势的骰子。\n- `/dis`：投掷带有劣势的骰子。\n- `/secret`：秘密投掷骰子。\n- `/explode`：投掷在最大值时爆炸的骰子。\n- `/history`：查看您的投掷历史。",
+    "details": "详细信息",
+    "explode_total": "**爆炸投掷的总结果：**",
+    "roll_error": "处理您的命令时发生错误。请确保使用正确的格式。",
+    "invalid_sides": "骰子的面数必须大于0。请使用至少有1个面的骰子。",
+    "secret_roll": "秘密投掷：",
+    "secret_roll_notification": "结果已发送至您的私信！",
+    "non_history": "没有记录的投掷。"
+}

@@ -1,0 +1,18 @@
+{
+  "welcome_message": "Olá a todos! Eu sou {bot.user.name}, um bot de rolagem de dados para RPGs!\nAqui estão alguns dos principais comandos que você pode usar:\n- `/roll [número]d[lados] [+ [bônus]]`: Role dados com o número especificado de lados e adicione um bônus opcional.\n`/info`: Veja informações sobre como usar o bot e todos os comandos disponíveis.\n`/history`: Veja o histórico de suas últimas rolagens.\n`/acess`: Ativar ou desativar acessibilidade (TTS) para rolagens de dados.\nSe quiser saber mais, visite meu site oficial! [Insira o link do site aqui]",
+  "access_disabled": "Acessibilidade desativada.",
+  "access_enabled": "Acessibilidade ativada. Todas as rolagens agora terão TTS.",
+  "result": "Resultado total:",
+  "bonus": "Bônus",
+  "total_result": "Resultado Total:",
+  "disadvantage_result": "Resultado com desvantagem:",
+  "advantage_result": "Resultado com vantagem:",
+  "info_message": "Aqui estão os comandos que você pode usar:\n- `/roll`: Role dados com o número especificado de lados.\n- `/adv`: Role dados com vantagem.\n- `/dis`: Role dados com desvantagem.\n- `/secret`: Role dados secretamente.\n- `/explode`: Role dados com explosão no valor máximo.\n- `/history`: Veja seu histórico de rolagens.",
+  "details": "Detalhes:",
+  "explode_total": "**Resultado da rolagem explosiva total:**",
+  "roll_error": "Houve um erro ao processar seu comando. Certifique-se de usar o formato correto.",
+  "invalid_sides": "O número de lados do dado deve ser maior que 0. Por favor, use um dado com pelo menos 1 lado.",
+  "secret_roll": "Rolagem secreta:",
+  "secret_roll_notification": "O resultado foi enviado para suas DMs!",
+  "non_history": "Nenhuma rolagem registrada"
+}

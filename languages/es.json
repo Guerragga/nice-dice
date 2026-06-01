@@ -1,0 +1,18 @@
+{
+    "welcome_message": "¡Hola a todos! ¡Soy {bot.user.name}, un robot que lanza dados para juegos de rol!\nEstos son algunos de los comandos principales que puedes usar:\n- `/roll [número]d [lados] [+ [bonificación]]`: Tira los dados con el número de caras especificado y agrega una bonificación opcional.\n`/info`: Ver información sobre cómo usar el bot y todos los comandos disponibles.\n`/history`: Consulta el historial de tus últimas tiradas.\n`/access`: Activa o desactiva la accesibilidad (TTS) para las tiradas de dados.\n¡Si quieres saber más, visita mi sitio web oficial!",
+    "access_disabled": "Accesibilidad deshabilitada.",
+    "access_enabled": "Accesibilidad habilitada. Todas las tiradas ahora tendrán TTS.",
+    "result": "Resultado total:",
+    "bonus": "Bonificación",
+    "total_result": "Resultado total:",
+    "disadvantage_result": "Resultado de desventaja:",
+    "advantage_result": "Resultado con ventaja:",
+    "info_message": "Estos son los comandos que puedes usar:\n- `/roll`: Tira los dados con el número de lados especificado.\n- `/adv`: Tira los dados con ventaja.\n- `/dis`: Tira los dados con desventaja.\n- `/secret`: Tira los dados en secreto.\n- `/explode`: Tira los dados con explosión al valor máximo.\n- `/history`: Ve tu historial de tiradas.",
+    "details": "Detalles",
+    "explode_total": "**Resultado total de la tirada explosiva:**",
+    "roll_error": "Hubo un error al procesar tu comando. Asegúrate de usar el formato correcto.",
+    "invalid_sides": "El número de lados del dado debe ser mayor que 0. Por favor usa un dado con al menos 1 lado.",
+    "secret_roll": "Tirada secreta:",
+    "secret_roll_notification": "¡El resultado ha sido enviado a tus DM!",
+    "non_history": "No se registraron tiradas."
+}

@@ -1,0 +1,18 @@
+{
+    "welcome_message": "Bonjour à tous ! Je suis {bot.user.name}, un robot qui lance des dés pour les RPG !\nVoici quelques-unes des commandes principales que vous pouvez utiliser :\n- `/roll [number]d [sides ] [+ [bonus]]` : lancez des dés avec le nombre de faces spécifié et ajoutez un bonus facultatif.\n`/info` : affichez des informations sur la façon d'utiliser le bot et toutes les commandes disponibles.\n`/history ` : Consultez l'historique de vos derniers lancers.\n`/access` : activez ou désactivez l'accessibilité (TTS) pour les lancers de dés.\nSi vous souhaitez en savoir plus, visitez mon site officiel !",
+    "access_disabled": "Accessibilité désactivée.",
+    "access_enabled": "Accessibilité activée. Tous les parchemins auront désormais TTS.",
+    "result": "Résultat total :",
+    "bonus": "Bonus",
+    "total_result": "Résultat total :",
+    "disadvantage_result": "Résultat désavantageux :",
+    "advantage_result": "Résultat avec avantage :",
+    "info_message": "Voici les commandes que vous pouvez utiliser :\n- `/roll` : Lancez les dés avec le nombre de faces spécifié.\n- `/adv` : Lancez les dés avec avantage.\n- `/dis ` : Lancez les dés avec désavantage.\n- `/secret` : Lancez les dés en secret.\n- `/explode` : Lancez les dés avec explosion à la valeur maximale.\n- `/history` : Consultez l'historique de vos lancers.",
+    "details": "Détails",
+    "explode_total": "**Résultat total du jet explosif :**",
+    "roll_error": "Une erreur s'est produite lors du traitement de votre commande. Assurez-vous d'utiliser le format correct.",
+    "invalid_sides": "Le nombre de faces du dé doit être supérieur à 0. Veuillez utiliser un dé avec au moins 1 face.",
+    "secret_roll": "Lancer secret :",
+    "secret_roll_notification": "Le résultat a été envoyé à vos DM !",
+    "non_history": "Aucun lancer enregistré"
+}
