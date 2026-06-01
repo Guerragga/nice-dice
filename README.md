@@ -16,20 +16,6 @@ Bot de Discord para rolagem de dados em RPGs, com comandos slash, suporte a múl
 | `/setlanguage` | `pt_br` | Define o idioma do usuário. |
 | `/info` | — | Lista os comandos disponíveis. |
 
-## Melhorias aplicadas nesta versão
-
-- Removido token hardcoded do código.
-- Adicionado carregamento seguro por variável de ambiente `DISCORD_TOKEN`.
-- Removida a pasta `.idea` do pacote final.
-- Corrigido `requirements.txt`, que estava salvo em encoding inadequado.
-- Separada a regra de dados em `dice.py`, permitindo testes sem depender do Discord.
-- Corrigido erro de chave de tradução em `/explode`.
-- Adicionada validação para expressões inválidas, quantidade máxima de dados e lados máximos.
-- Adicionado limite de explosões para evitar loop infinito em dados explosivos.
-- Corrigido tratamento de erro quando DM está bloqueada no comando `/secret`.
-- Adicionado histórico com limite para evitar mensagens gigantes.
-- Adicionado `.gitignore`, `.env.example`, testes e documentação de setup.
-
 ## Como rodar localmente
 
 ### 1. Criar ambiente virtual
@@ -82,8 +68,6 @@ DISCORD_TOKEN=seu_token_real_aqui
 DEFAULT_LANGUAGE=pt_br
 ```
 
-> Importante: o token antigo estava exposto no projeto original. Gere um novo token no painel do Discord antes de publicar o repositório.
-
 ### 4. Rodar o bot
 
 ```bash
@@ -109,12 +93,3 @@ python -m unittest discover
 ├── requirements.txt
 └── README.md
 ```
-
-## Segurança antes de subir no GitHub
-
-Antes de publicar:
-
-1. Gere um novo token para o bot no Discord Developer Portal.
-2. Nunca envie `.env` para o repositório.
-3. Verifique se o repositório não contém `.idea`, `__pycache__`, `.venv` ou arquivos temporários.
-4. Use o `.env.example` apenas como modelo público.
